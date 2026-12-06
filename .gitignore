@@ -1,0 +1,19 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Uploaded / sample PDFs
+*.pdf
+
+# Persisted vector index
+data/
+
+# Python cache & tests
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Environment variables
+.env
